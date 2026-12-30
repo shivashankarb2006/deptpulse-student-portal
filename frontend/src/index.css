@@ -1276,14 +1276,20 @@ textarea {
   }
 
   .header-actions .btn {
-    flex: 1;
-    min-width: 120px;
+    flex: 1 1 auto;
+    min-width: 0;
   }
 
   .toast-container {
     left: 0.9rem;
     right: 0.9rem;
     max-width: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-actions .btn {
+    flex: 1 1 100%;
   }
 }
 
